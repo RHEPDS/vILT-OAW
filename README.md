@@ -35,9 +35,6 @@ Upon attending this workshop, participants will be able to:
 + Pass the PTP DO280 Assessment and, optionally, the EX280 certification through self-learning.
 
 ## Agenda
-### To have an agenda in your timezone, please use this link:
-
-https://rhepds.github.io/vILT-VMA/#/attendee?d=z1.eJytll1v2jAUhv_Kka86KaxOgGrkjo9uq_pBBa0qdaoqNzkwC2NHtkOHqv73yWEraRoDmcYFN7H8Puf4fX38Qh5XJA4DYtAYrqQh8Y8XYrkVSGJyhyJRSwQmUziTVisSkDTXzHIlL7nMLRoSh92AGMu0PZuOSUwiGp20wrAVtW_ol5jSmNLPlNJ7EhCUad2asPu25jXYip_nT6glWjSF_jhDOf3JZxbGK9Qrjs91MCd0B0xJyAPT88GcSWOZEIVYQ93eft2Q-nQHk9P-ebOuv9_MK9imtYLXqA03FqWFqVWazRHGmS2cUUPR2UXR3nf2Yegr-wrts9ILLucwVHLG53-ECyeof-IJD-hKVPZrmefWoIZLJtkcl641jzBRAltPzGAKLEnQGEiUS4iAo8mgP_xUR9f2muS9spfOc2ZFNNM8KTo0YmuImjimc0BOOzty6gTts3IB3SgaOIZpwgSX8wBus5RZDKCfptx9ZAJmyGyusfYAfTmqAnggvfndwCkNXzVbovNWYaXvpxeXTXxUlajHCKnPR43jXN3MK-i7P1iyyLOi1hE3zFjUMMFErVCvmxW-_1rpuJB5Ct_e3lNMcs1tU_XwgC6Ecae-C0Vy3WXSzzLBk81VoiRYlYGalUbL0Tdux5kJYChUnsIVs3yFAVzzDAWXaGpj7ffseyIPdeSj_hDrNvz9hV1Y8tpB5DNS94CUd3ekvJTfO6UXQrHUuBZ-HMsbwIh6CSNPv6ry9Yj_cVZWN_MKeu7dbe39NG15RlLPW-3-EdndMZKu8Jcb0ZgZsAqWm2hvicoPllou3zCqanq5yk15CEim0aC0qG_4Eu-VdIynuVYZHg9Qi8ILb2umTviCPaH48FiitLxwxNaR25DEpO5bu_LNLHg2Ymv3ip0xYTAo_T-8_gYwZSFR
 
 ### Day 1 (270 min total, plus Hands-On Lab)
 
@@ -63,7 +60,7 @@ https://rhepds.github.io/vILT-VMA/#/attendee?d=z1.eJytll1v2jAUhv_Kka86KaxOgGrkjo
 + OpenShift Security (45 min)
 + Managing Application on top of OpenShift (Cloud Native, Pipelines) (60 min)
 
-https://catalog.demo.redhat.com/workshop/pkkxk8
+Lab:  Link is TBD
 
 Password = OpenShift
 
